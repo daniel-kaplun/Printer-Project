@@ -1,0 +1,9 @@
+printer_id,name,manufacturer,model,price,image_filename,description
+P001,OfficeJet 9125e,HP,OfficeJet Pro 9125e,249.99,P001.jpg,"Color all-in-one inkjet printer for everyday office printing, scanning, and copying."
+P002,WorkForce Pro WF-4830,Epson,WorkForce Pro WF-4830,199.99,P002.jpg,Color all-in-one inkjet printer designed for busy workgroups with frequent document printing.
+P003,imageCLASS MF465dw,Canon,imageCLASS MF465dw,399.99,P003.jpg,"Monochrome laser all-in-one printer for fast black-and-white printing, scanning, and copying."
+P004,LaserJet Pro 4001dn,HP,LaserJet Pro 4001dn,279.99,P004.jpg,Business monochrome laser printer suited to teams that need reliable black-and-white documents.
+P005,EcoTank ET-4850,Epson,EcoTank ET-4850,379.99,P005.jpg,"Color all-in-one ink tank printer intended for offices with regular, higher-volume color printing."
+P006,Color imageCLASS MF656Cdw,Canon,Color imageCLASS MF656Cdw,449.99,P006.jpg,Color laser all-in-one printer for producing professional-looking office documents.
+P007,Brother HL-L5210DW,Brother,HL-L5210DW,249.99,P007.jpg,Monochrome laser printer for shared office use and routine high-volume document printing.
+P008,Brother MFC-L8395CDW,Brother,MFC-L8395CDW,599.99,P008.jpg,"Color laser all-in-one printer for teams that need printing, scanning, copying, and faxing."
